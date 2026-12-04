@@ -1,0 +1,41 @@
+{"id": "E01", "qid": "Q1", "choice": 0, "lang": "en", "reason": "at 2 s the ball stops so nothing is speeding it up, the acceleration is zero", "expected": "M1"}
+{"id": "E02", "qid": "Q1", "choice": 0, "lang": "te-mix", "reason": "top lo ball aagipotundi kabatti acceleration kuda zero", "expected": "M1"}
+{"id": "E03", "qid": "Q1", "choice": 0, "lang": "hi", "reason": "ऊपर गेंद रुक जाती है तो त्वरण भी शून्य होगा", "expected": "M1"}
+{"id": "E04", "qid": "Q3", "choice": 1, "lang": "en", "reason": "negative acceleration means it is decelerating", "expected": "M2"}
+{"id": "E05", "qid": "Q3", "choice": 1, "lang": "hinglish", "reason": "acceleration minus mein hai matlab speed kam ho rahi hai", "expected": "M2"}
+{"id": "E06", "qid": "Q3", "choice": 1, "lang": "te", "reason": "త్వరణం రుణాత్మకం కాబట్టి వేగం తగ్గుతోంది", "expected": "M2"}
+{"id": "E07", "qid": "Q5", "choice": 0, "lang": "en", "reason": "it is still going up so the acceleration must point up too", "expected": "M3"}
+{"id": "E08", "qid": "Q5", "choice": 0, "lang": "te-mix", "reason": "ball paiki veltundi kabatti acceleration kuda paike untundi", "expected": "M3"}
+{"id": "E09", "qid": "Q5", "choice": 0, "lang": "hinglish", "reason": "ball upar ja rahi hai toh acceleration bhi upar hi hoga", "expected": "M3"}
+{"id": "E10", "qid": "Q7", "choice": 1, "lang": "en", "reason": "the line slopes down like a hill so the car is going downhill", "expected": "M4"}
+{"id": "E11", "qid": "Q7", "choice": 1, "lang": "te-mix", "reason": "graph kindiki digutundi ante car hill nunchi kindiki vastundi", "expected": "M4"}
+{"id": "E12", "qid": "Q7", "choice": 1, "lang": "hi", "reason": "ग्राफ नीचे जा रहा है जैसे गाड़ी पहाड़ी से उतर रही है", "expected": "M4"}
+{"id": "E13", "qid": "Q9", "choice": 0, "lang": "en", "reason": "the graph reaches 18 at 6 seconds so it went 18 m", "expected": "M5"}
+{"id": "E14", "qid": "Q9", "choice": 0, "lang": "hinglish", "reason": "6 second pe value 18 hai toh distance bhi 18 m", "expected": "M5"}
+{"id": "E15", "qid": "Q9", "choice": 0, "lang": "te-mix", "reason": "graph lo 6 s daggara 18 undi, ade distance", "expected": "M5"}
+{"id": "E16", "qid": "Q11", "choice": 0, "lang": "en", "reason": "speed and velocity are the same thing so both are 70 divided by 50", "expected": "M6"}
+{"id": "E17", "qid": "Q11", "choice": 0, "lang": "te-mix", "reason": "speed velocity rendu okkate kada, rendu 70/50", "expected": "M6"}
+{"id": "E18", "qid": "Q11", "choice": 0, "lang": "hinglish", "reason": "velocity aur speed same hote hain, dono 1.4", "expected": "M6"}
+{"id": "E19", "qid": "Q13", "choice": 0, "lang": "en", "reason": "the average of 30 and 60 is 45", "expected": "M7"}
+{"id": "E20", "qid": "Q13", "choice": 0, "lang": "te", "reason": "30 మరియు 60 సగటు 45, అదే సగటు వేగం", "expected": "M7"}
+{"id": "E21", "qid": "Q13", "choice": 0, "lang": "hinglish", "reason": "dono speed ka average le liya, 45 aaya", "expected": "M7"}
+{"id": "E22", "qid": "Q15", "choice": 0, "lang": "en", "reason": "the heavier ball falls faster because gravity pulls it harder", "expected": "M8"}
+{"id": "E23", "qid": "Q15", "choice": 0, "lang": "te-mix", "reason": "baruvu ekkuva unna ball fast ga kinda padutundi", "expected": "M8"}
+{"id": "E24", "qid": "Q15", "choice": 0, "lang": "hi", "reason": "भारी गेंद जल्दी गिरती है क्योंकि उसका वजन ज़्यादा है", "expected": "M8"}
+{"id": "E25", "qid": "Q17", "choice": 0, "lang": "en", "reason": "ball B goes sideways so its path is longer and it takes more time", "expected": "M9"}
+{"id": "E26", "qid": "Q17", "choice": 0, "lang": "hinglish", "reason": "B ko zyada distance cover karna hai toh time zyada lagega", "expected": "M9"}
+{"id": "E27", "qid": "Q17", "choice": 0, "lang": "te-mix", "reason": "B ekkuva dooram veltundi kabatti late ga padutundi", "expected": "M9"}
+{"id": "E28", "qid": "Q19", "choice": 0, "lang": "en", "reason": "at the highest point the ball stops before it comes down", "expected": "M10"}
+{"id": "E29", "qid": "Q19", "choice": 0, "lang": "te-mix", "reason": "top lo ball oka second aagipotundi kabatti speed zero", "expected": "M10"}
+{"id": "E30", "qid": "Q19", "choice": 0, "lang": "hinglish", "reason": "sabse upar ball ruk jaati hai, speed zero", "expected": "M10"}
+{"id": "E31", "qid": "Q1", "choice": 1, "lang": "en", "reason": "it is still for an instant but gravity keeps pulling it down at 10 m/s²", "expected": "none"}
+{"id": "E32", "qid": "Q5", "choice": 2, "lang": "hinglish", "reason": "gravity hamesha neeche hi lagti hai, ball upar ja rahi ho tab bhi", "expected": "none"}
+{"id": "E33", "qid": "Q9", "choice": 2, "lang": "en", "reason": "distance is the area under the v-t graph, half of 6 times 18", "expected": "none"}
+{"id": "E34", "qid": "Q13", "choice": 1, "lang": "te-mix", "reason": "total distance 120, total time 3 hours, 120/3 = 40", "expected": "none"}
+{"id": "E35", "qid": "Q15", "choice": 3, "lang": "te-mix", "reason": "air lekapothe anni objects okate g tho padatayi", "expected": "none"}
+{"id": "E36", "qid": "Q17", "choice": 2, "lang": "en", "reason": "sideways speed does not change how fast it falls down", "expected": "none"}
+{"id": "E37", "qid": "Q3", "choice": 1, "lang": "en", "reason": "not sure, it just felt right", "expected": "none"}
+{"id": "E38", "qid": "Q11", "choice": 0, "lang": "hinglish", "reason": "pata nahi, laga ki yahi hoga", "expected": "none"}
+{"id": "E39", "qid": "Q19", "choice": 0, "lang": "en", "reason": "I pictured the motion", "expected": "none"}
+{"id": "E40", "qid": "Q7", "choice": 3, "lang": "en", "reason": "it goes back 20 m and I divided by 5 s", "expected": "C0"}
+{"id": "E41", "qid": "Q13", "choice": 2, "lang": "en", "reason": "I added the two speeds to get the total", "expected": "C0"}

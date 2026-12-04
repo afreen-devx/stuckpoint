@@ -139,7 +139,8 @@ async function fileBackend(): Promise<Backend> {
   const { mkdirSync } = await import("node:fs");
   const path = (await import("node:path")).default;
   const file = process.env.DB_PATH ?? path.join(process.cwd(), "data", "stuckpoint.db");
-  const absolute = path.isAbsolute(file) ? file : path.join(process.cwd(), file);
+  // Only used without Turso (on your own computer), so the bundler need not trace it.
+  const absolute = path.isAbsolute(file) ? file : path.join(/*turbopackIgnore: true*/ process.cwd(), file);
   mkdirSync(path.dirname(absolute), { recursive: true });
   const db = new DatabaseSync(absolute);
   db.exec("PRAGMA journal_mode = WAL");

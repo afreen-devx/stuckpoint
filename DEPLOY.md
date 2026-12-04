@@ -22,8 +22,8 @@ The tables are created automatically on the first request.
 | Name | Value |
 | --- | --- |
 | `LLM_PROVIDER` | `google` |
-| `LLM_MODEL` | `gemini-3.8-flash` |
-| `LLM_FALLBACK_MODEL` | `gemini-3.5-flash-lite` |
+| `LLM_MODEL` | `gemini-3.5-flash-lite` |
+| `LLM_FALLBACK_MODEL` | `gemini-3.8-flash` |
 | `LLM_API_KEY` | your Gemini key |
 | `TURSO_DATABASE_URL` | the `libsql://` URL from Turso |
 | `TURSO_AUTH_TOKEN` | the Turso token |

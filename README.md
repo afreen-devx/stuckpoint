@@ -1,6 +1,8 @@
-# StuckPoint
+<p align="center">
+  <img src="assets/readme/header.svg" alt="StuckPoint: a kinematics tutor that finds the wrong idea behind a mistake, tutors it in English, Telugu or Hindi, and checks the learning with fixed answer keys" width="100%">
+</p>
 
-A kinematics tutor for class 11 and 12 students that finds the exact wrong idea behind a student's
+**StuckPoint** is a kinematics tutor for class 11 and 12 students that finds the exact wrong idea behind a student's
 mistakes, tutors that one idea in English, Telugu or Hindi, and checks the learning with new
 questions scored against fixed answers.
 
@@ -16,6 +18,10 @@ same mistake on new questions. And most learning apps measure time spent or ques
 whether anyone learned.
 
 ## How it works
+
+<p align="center">
+  <img src="assets/readme/flow.svg" alt="How StuckPoint works: pre-test, diagnosis, tutoring, mastery check, post-test and retention" width="100%">
+</p>
 
 1. **Pre-test.** Ten questions, mostly with numbers. For each answer the student writes one line on
    why, in any language. Answers under 4 seconds, or marked "I guessed", are never used as evidence.
@@ -49,6 +55,10 @@ acceleration), written by the team, not generated.
 | Grades the student's own-words explanation | See names, emails or phone numbers: students use anonymous IDs |
 
 ## Reliability
+
+<p align="center">
+  <img src="assets/readme/signals.svg" alt="The two-signal rule: a misconception counts as found only when a tagged wrong answer and the AI's reading of the reason agree; one signal alone is only possible" width="100%">
+</p>
 
 - **Fixed answer keys.** Every test is scored by code against the question pack, never by the AI.
 - **Two signals before "found".** A wrong answer alone, or an AI reading alone, is only "possible".
